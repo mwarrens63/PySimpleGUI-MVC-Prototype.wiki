@@ -13,19 +13,13 @@ The reservations View (GUI) is implemented in the reservationsView.py module via
 
 The screens comprising the GUI are shown below in Figures 2, 3, and 4.
 
-![CreateReservationWindow](https://user-images.githubusercontent.com/47991799/225980451-40771ed0-29ae-497d-9052-a479d461fbb9.png)
-
-_**Figure 2: Create Reservation Window**_
+![CreateReservationWindow](https://user-images.githubusercontent.com/47991799/225980451-40771ed0-29ae-497d-9052-a479d461fbb9.png) _**Figure 2: Create Reservation Window**_
 
 
-![DeleteEditReservation](https://user-images.githubusercontent.com/47991799/225980940-3bd83353-ca7f-4515-a805-801055648c25.png)
-
-_**Figure 3:  Reservations Window**_
+![DeleteEditReservation](https://user-images.githubusercontent.com/47991799/225980940-3bd83353-ca7f-4515-a805-801055648c25.png) _**Figure 3:  Reservations Window**_
 
 
-![EditReservationWindow](https://user-images.githubusercontent.com/47991799/225981309-a1507d1c-0871-4a87-bcc6-1d02933fa192.png)
-
-_**Figure 4:  Edit Reservations Window**_
+![EditReservationWindow](https://user-images.githubusercontent.com/47991799/225981309-a1507d1c-0871-4a87-bcc6-1d02933fa192.png) _**Figure 4:  Edit Reservations Window**_
 
 
 More text goes here ...
