@@ -10,8 +10,7 @@ The architecture for the Reservations Demo System in shown in Figure 1.  The Mod
 **Figure 1:  Reservations Demo MVC Architecture**
 
 ***
-
-![UML png-1](https://user-images.githubusercontent.com/47991799/226061657-8868bea7-6822-4471-8659-79c8c6248e57.png)
+![Screenshot from 2023-03-18 15-58-22](https://user-images.githubusercontent.com/47991799/226135417-c8a178c0-4430-4548-8ec2-a6f250ae9ebe.png)
 
 _**Figure 2:  UML Diagram for Reservations System Python Modules and Their Associated Classes, Attributes, and Methods**_
 
