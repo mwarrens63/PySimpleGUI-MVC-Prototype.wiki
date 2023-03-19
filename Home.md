@@ -42,6 +42,8 @@ Note the Controller **deleteReservation** and **updateReservation** methods used
 ```
 This approach enables the Controller to update and refresh the the **Reservations Window**, and the View only exposes what the Controller needs to update the appropriate View window.
 
+As noted in the **README.md**,
+
 ***
 
 ![ReservationsDemoMVC png-1](https://user-images.githubusercontent.com/47991799/225977712-15902309-9f27-49f6-a01d-28be326a07a2.png)
