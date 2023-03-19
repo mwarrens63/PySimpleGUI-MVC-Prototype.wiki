@@ -1,3 +1,5 @@
+As noted in the most of the GUI (reservationsView) code was initially written while following a very good YouTube tutorial provided by The CS Classroom (Intro To PySimpleGUI: An 8-Part Tutorial Series (with databases)). After completing tutorials 1-6, I decided to rewrite the tutorial code as an MVC design using Python classes to implement the reservations View.
+
 The architecture for the Reservations Demo System in shown in Figure 1.  The Model-View-Controller (MVC) architecture is implemented via three python modules:
 * **_reservationsView.py_**,
 * **_reservationsController.py_**, and
