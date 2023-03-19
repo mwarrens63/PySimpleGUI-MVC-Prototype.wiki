@@ -5,11 +5,11 @@ The architecture for the Reservations Demo System in shown in Figure 1.  The Mod
 
 Figure 2 shows the UML diagrams for the Python modules and their associated classes.  Python modules are presented as module stereotypes that show their imports, attributes, and methods.  If a Python module contains classes, they are shown above the module via an association link (dashed line without arrows).  The relationship between Python module classes is shown via standard UML connectors.  Note that the **_reservationsView.py_** module imports all of **_reservationsController.py_** methods, so that they become available to all of the **_reservationsView.py_** classes. Likewise, the _**reservationsController.py**_ module imports all of the _**reservationsModel.py**_ methods.
 
-The reservations View (GUI) is implemented in the _**reservationsView.py**_ module via three Python classes that utilize the PySimpleGUI package.  The Python classes and corresponding windows are as follows:
+The reservations View (GUI) is implemented in the _**reservationsView.py**_ module via three Python classes that utilize the PySimpleGUI package.  These GUI windows display forms and tables for entering, displaying, and editing reservations data. The Python classes and corresponding windows are as follows:
 * **class ReservationsSystem** -- The window for creating reservations (Figure 3),
 * **class ReservationsWindow** -- The modal window for displaying and deleting reservations (Figure 4), and
-* **class ReservationsEditWindow** -- The modal window for changing reservations (Figure 5). 
-These GUI windows display forms and tables for entering, displaying, and editing reservations data.  
+* **class ReservationsEditWindow** -- The modal window for changing reservations (Figure 5).
+ 
 
 Another major role of the View is to validate user input whenever a user creates or changes (updates) a reservation.  If one or more errors are detected when a user clicks the **Reserve Ticket** button on the **Flight Reservations System** window or clicks the **Save Reservation** button on the **Edit Reservation** window, a pop-up error message lists all of the errors.  When the message is dismissed, focus returns to the window so that the user can correct the error.
 
@@ -17,8 +17,8 @@ The Model is a Python module that uses the peewee ORM connected to a Sqlite data
 
 The Controller is a Python module that connects the View and Model. The Controller provides high-level CRUD methods connecting the View to the Model. It converts the data retrieved from the Model to a format that is usable by the View. For example, the PySimpleGUI **Tree** widget, which is used to implement the table on the **Reservations Window**, requires data formatted as **TreeData**. 
 
-The Controller also updates the View whenever the Model has changed--after an update or deletion.  When the View sends a request to the Controller to **delete** or **update** a reservation, it passes a reference to the **Reservations Window** as one of the method parameters:
-
+The Controller also updates the View whenever the Model has changed (i.e., an update or deletion).  When the View sends a request to the Controller to **delete** or **update** a reservation, it passes a reference to the **Reservations Window** as one of the method parameters. 
+Note the Controller **deleteReservation** and **updateReservation** methods used by the View use **viewRef** to update **treedata** and to refresh the **Reservations Window** contents.
 ```python
 * def deleteReservation(idval, viewRef=None) -> None:
     rm.deleteReservation(idval)
@@ -38,7 +38,7 @@ The Controller also updates the View whenever the Model has changed--after an up
         viewRef.refreshTree()
     return()
 ```
-This enables the Controller to update and refresh the the **Reservations Window**, and the View only exposes what the Controller needs to update the View.
+This approach enables the Controller to update and refresh the the **Reservations Window**, and the View only exposes what the Controller needs to update the appropriate View window.
 
 ***
 
@@ -77,7 +77,7 @@ _**Figure 5:  Edit Reservations Window**_
 
 ***
 
-More text goes here ...
+Discuss the organization of the View PySimpleGUI code ...
 
 
 
