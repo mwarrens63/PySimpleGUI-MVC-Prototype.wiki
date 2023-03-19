@@ -20,7 +20,7 @@ The Model is a Python module that uses the peewee ORM connected to a Sqlite data
 The Controller is a Python module that connects the View and Model. The Controller provides high-level CRUD methods connecting the View to the Model. It converts the data retrieved from the Model to a format that is usable by the View. For example, the PySimpleGUI **Tree** widget, which is used to implement the table on the **Reservations Window**, requires data formatted as **TreeData**. 
 
 The Controller also updates the View whenever the Model has changed (i.e., an update or deletion).  When the View sends a request to the Controller to **delete** or **update** a reservation, it passes a reference to the **Reservations Window** as one of the method parameters. 
-Note the Controller **deleteReservation** and **updateReservation** methods used by the View use **viewRef** to update **treedata** and to refresh the **Reservations Window** contents.
+Note the Controller **deleteReservation** and **updateReservation** methods used by the View use **viewRef** to update **treedata** and to refresh the **Reservations Window** contents:
 ```python
 * def deleteReservation(idval, viewRef=None) -> None:
     rm.deleteReservation(idval)
