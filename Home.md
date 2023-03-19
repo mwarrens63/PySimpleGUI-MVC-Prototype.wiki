@@ -42,7 +42,11 @@ Note the Controller **deleteReservation** and **updateReservation** methods used
 ```
 This approach enables the Controller to update and refresh the the **Reservations Window**, and the View only exposes what the Controller needs to update the appropriate View window.
 
-As noted in the **README.md**,
+As noted in the **README.md**, I have not seen other examples on the Web of using **PySimpleGUI** within Python classes, but I found it a convenient way to develop python GUI applications.  PySimpleGUI uses nested **lists** to lay out its window elements. Then you create the window and pass in your custom layout.
+
+The last block of code is the event loop. A graphical user interface needs to run inside a loop and wait for the user to do something. For example, the user might need to press a button in your UI or type something with their keyboard. When they do that, those events are processed by the event loop.
+
+When you use PySimpleGUI, usually write an infinite while loop that reads events from the window object. If the user presses the OK button or the Exit button, then you want the program to end. To accomplish that, you break out of the loop and close() the window.
 
 ***
 
