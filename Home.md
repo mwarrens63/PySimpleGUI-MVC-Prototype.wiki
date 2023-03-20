@@ -52,6 +52,8 @@ The PySimpleGUI **event loop** processes window input (e.g., button presses, key
 
 Of course, any method can be called from the `__init()__` constructor or from the public `run()` method.  For example, note the use of the `_clearEntries()` method at the end of the `'Reserve Ticket'` event in the public `run()` method.  The `_clearEntries()` method demonstrates the advantage of capturing a reference to `sg.Window` in the `self._window` instance variable.
 
+**A clear advantage of using PySimpleGUI within Python classes is that any GUI window that you develop this way can be reused via inheritance.**  If you look at the classes included in the reservationsView.py module, you will see that the `class ReservationsEditWindow(ReservationsSystem)` is inherited from `class ReservationsSystem`, and that much less code is required to implement the edit window because it inherits all the layout and validation code from the parent class.
+
 ```python
 import PySimpleGUI as sg
 
