@@ -46,11 +46,11 @@ As noted in the **README.md**, I have not seen other examples on the Web of usin
 
 The code listed below provides a template Python class for a PySimpleGUI window.  
 
-PySimpleGUI uses nested **lists** to lay out its window elements. The layout code may include code that populates window elements (e.g., a listbox, table widget, or tree widget). Then you create the window passing in your custom **layout** as a parameter.  Notice that a reference to he window is captured in in the instance variable `self._window`, thereby making it available to all class methods. **This code is placed in the class constructor or `__init__()` method.** 
+PySimpleGUI uses nested **lists** to lay out its window elements. The layout code may include code that populates window elements (e.g., a listbox, table widget, or tree widget). Then you create the window passing in your custom **layout** as a parameter.  Notice that a reference to `sg.Window` is captured the instance variable `self._window`, thereby making it available to all class methods. **This code is placed in the class constructor or `__init__()` method.** 
 
-PySimpleGUI uses nested **lists** to lay out its window elements. The layout code may include code that populates window elements (e.g. a listbox, table widget, or tree widget). Then you create the window passing in your custom **layout** as a parameter. The last block of code is an **event loop**. The **event loop** processes window input (e.g., button presses, keyboard entry, table row selection, etc.).  The **event loop** is typically an infinite **while loop**.  One of the events often processed in this loop is pressing a **SUBMIT** or **SAVE** button.  These events will often execute code to validate user input and persist user input in a database. Users typically press an **Exit button** to break out of the loop and close the window when they are finished using the window.  
+The PySimpleGUI **event loop** processes window input (e.g., button presses, keyboard entry, table row selection, etc.).  The **event loop** is typically an infinite **while loop**.  One of the events often processed in this loop is pressing a **SUBMIT** or **SAVE** button.  These events will often execute code to validate user input and persist user input in a database. Users typically press an **Exit button** to break out of the loop and close the window when they are finished using the window.  **This code is placed in the public `run()` method.**
 
-The window layout, window initialization, and event loop described in the previous paragraph is easily encapsulated in a Python class.
+Of course, any method can be called from the `__init()__` constructor or from the public `run()` method.  For example, note the use of the `_clearEntries()` method at the end of the `'Reserve Ticket'` event in the public `run()` method.  The `_clearEntries()` method demonstrates the advantage of capturing a reference to `sg.Window` in the `self._window` instance variable.
 
 ```python
 import PySimpleGUI as sg
@@ -105,19 +105,19 @@ class stubWindow:
         
         
     def run(self) -> None:
-		# Process events
+        # Process events
         while True:      
             event, values = self._window.Read() 
             print(event, values)
             if event in ('Exit', sg.WIN_CLOSED):
                 break
             elif event == 'Reserve Ticket':
-				# Validation processing goes here
-				# Database persistence goes here
+		# Validation processing goes here
+		# Database persistence goes here
                 self._clearEntries()  # Clear screen after successful db CREATE
                 continue
             elif event == 'See Reservations':
-				# Display new screen here
+		# Display new screen here
                 continue
             else:
                 continue
