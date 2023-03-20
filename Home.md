@@ -85,8 +85,11 @@ _**Figure 5:  Edit Reservations Window**_
 
 ***
 
-(Everything you need to know about **PySimpleGUI** can be found here [PySimpleGUI](https://www.pysimplegui.org/en/latest/).
-Everything you need to know about **peewee** can be found here [peewee](https://docs.peewee-orm.com/en/latest/).  The UML diagrams shown here  were generated with the Pro Version of [Pynsource](https://www.pynsource.com/index.html).)
+* Everything you need to know about **PySimpleGUI** can be found here [PySimpleGUI](https://www.pysimplegui.org/en/latest/).
+
+* Everything you need to know about **peewee** can be found here [peewee](https://docs.peewee-orm.com/en/latest/).  
+
+* The UML diagrams shown here  were generated with the Pro Version of [Pynsource](https://www.pynsource.com/index.html).
 
 
 
