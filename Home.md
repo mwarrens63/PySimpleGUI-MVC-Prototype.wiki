@@ -44,6 +44,10 @@ This approach enables the Controller to update and refresh the the **Reservation
 
 As noted in the **README.md**, I have not seen other examples on the Web of using **PySimpleGUI** within Python classes, but I found it a convenient way to develop python **PySimpleGUI** applications.  
 
+The code listed below provides a template Python class for a PySimpleGUI window.  
+
+PySimpleGUI uses nested **lists** to lay out its window elements. The layout code may include code that populates window elements (e.g., a listbox, table widget, or tree widget). Then you create the window passing in your custom **layout** as a parameter.  Notice that a reference to he window is captured in in the instance variable `self._window`, thereby making it available to all class methods. **This code is placed in the class constructor or `__init__()` method.** 
+
 PySimpleGUI uses nested **lists** to lay out its window elements. The layout code may include code that populates window elements (e.g. a listbox, table widget, or tree widget). Then you create the window passing in your custom **layout** as a parameter. The last block of code is an **event loop**. The **event loop** processes window input (e.g., button presses, keyboard entry, table row selection, etc.).  The **event loop** is typically an infinite **while loop**.  One of the events often processed in this loop is pressing a **SUBMIT** or **SAVE** button.  These events will often execute code to validate user input and persist user input in a database. Users typically press an **Exit button** to break out of the loop and close the window when they are finished using the window.  
 
 The window layout, window initialization, and event loop described in the previous paragraph is easily encapsulated in a Python class.
@@ -51,7 +55,7 @@ The window layout, window initialization, and event loop described in the previo
 ```python
 import PySimpleGUI as sg
 
-# Protoype window layout template for ReservationsSystem
+# PySimpleGUI Python class template
 class stubWindow:
     def __init__(self, theme='lightGreen'):
         
