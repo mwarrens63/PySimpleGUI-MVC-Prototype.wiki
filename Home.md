@@ -116,7 +116,7 @@ class stubWindow:
 		# Database persistence goes here
                 self._clearEntries()  # Clear screen after successful db CREATE
                 continue
-            elif event == 'See Reservations':
+            elif event == 'Display Screen':
 		# Display new screen here
                 continue
             else:
